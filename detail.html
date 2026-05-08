@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=DM+Sans:ital,wght@0,100..1000;1,100..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1e1b14",
+                        "surface-container-high": "#e9e8e7",
+                        "surface": "#fbf9f9",
+                        "on-secondary-fixed-variant": "#474836",
+                        "secondary": "#5e604d",
+                        "secondary-fixed-dim": "#c8c8b0",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#e5e2e1",
+                        "secondary-container": "#e1e1c9",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f5f3f3",
+                        "on-secondary-fixed": "#1b1d0e",
+                        "on-primary-container": "#858383",
+                        "inverse-primary": "#c8c6c5",
+                        "inverse-on-surface": "#f2f0f0",
+                        "primary": "#000000",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e4e2e2",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "inverse-surface": "#303031",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1b1c1c",
+                        "on-tertiary-container": "#888379",
+                        "tertiary-fixed-dim": "#ccc6ba",
+                        "secondary-fixed": "#e4e4cc",
+                        "primary-container": "#1c1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#5f5e5e",
+                        "surface-dim": "#dbdad9",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#fbf9f9",
+                        "surface-container": "#efeded",
+                        "tertiary-container": "#1e1b14",
+                        "outline": "#747878",
+                        "tertiary": "#000000",
+                        "on-primary-fixed-variant": "#474746",
+                        "background": "#fbf9f9",
+                        "surface-container-highest": "#e4e2e2",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e9e2d6",
+                        "outline-variant": "#c4c7c7",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1b1c1c",
+                        "on-secondary-container": "#636451",
+                        "on-tertiary-fixed-variant": "#4a463e",
+                        "on-surface-variant": "#444748"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-gap": "160px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "80px",
+                        "container-max": "1440px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Bodoni Moda"],
+                        "body-md": ["DM Sans"],
+                        "body-lg": ["DM Sans"],
+                        "label-caps": ["DM Sans"],
+                        "headline-md": ["Bodoni Moda"],
+                        "display-lg": ["Bodoni Moda"],
+                        "display-xl": ["Bodoni Moda"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.7", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.8", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.15em", "fontWeight": "500"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "display-xl": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf9f9;
+        }
+        /* Custom scrollbar for minimalist feel */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fbf9f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1b1c1c;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-surface dark:bg-surface">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed cursor-pointer" data-icon="menu">menu</span>
+</div>
+<a href="index.html" class="hover:opacity-70 transition-opacity"><div class="text-headline-md font-headline-md tracking-tighter text-primary dark:text-primary-fixed">極簡亞麻</div></a>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed cursor-pointer" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</header>
+<main class="pt-24 pb-section-gap max-w-container-max mx-auto">
+<!-- Product Editorial Section -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop">
+<!-- Gallery: Spans 7 columns on desktop -->
+<div class="md:col-span-7 flex flex-col gap-4">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover grayscale-[20%]" data-alt="A high-fashion editorial photograph of a minimalist oatmeal-colored linen shirt hanging in a bright, sun-drenched architectural space. The fabric has a rich, organic texture with soft wrinkles that catch the gentle side-lighting. The background consists of clean white walls and subtle shadows, emphasizing a quiet luxury aesthetic. The overall mood is serene and sophisticated, with a neutral color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq9qHBOZ9Mjm81a1xEEkqXYhSsOF9CzevleJnVgng_4ob5aR8ArbAUcQlP4kQV-Y0EBr9um2JyS5Ctjln35jfjRi6G_bYC-o154gPCVmBN4uKyzLkF4eAZq1DZAulFuuWEL7V0cbZk7MwhmWWbF4OJjG7nhPurlOIlXqJFdWlEb0wfp_MIh8uLi63cC5QAcWMdB6zfKq0c9UBwNKE2Ro9m1rWN2rTGW9KzbPtqCRZrMccKcw--GTQSCuKKDfoB-uHRnBseGRMS-6I"/>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<img class="aspect-square object-cover bg-surface-container-low opacity-60 hover:opacity-100 transition-opacity cursor-pointer" data-alt="A close-up detail shot of the texture of an organic linen shirt in oatmeal color. The photograph focuses on the fine weave of the fabric and the minimalist collar construction. Soft, diffused indoor lighting highlights the natural fibers. The aesthetic is clean and artisanal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO_51VStn-lDwwUgnmjdyAkyZqyMGX6T4MsSFGloU0yulO8wzrfNSF48TdU2fBKmJFiVK-izzvov8xsC7cIS0vOV29Ef_8ZlJttZ0XLyK6UeC9aAma_vnZW1ZWZvLqJZXzW6TbnvSQixs-KaBOvcMimBZgS7-AEHUtHT_moT7zLq_g_2zCak2dJ4A-cFdq9bVJd3Cm6cxX1rAJ2wVyy1Ozm3_u2WwGwqRQT5eN1lYp8XVrwVKXgKVPgnedhXO4gTI_GmnaxgK8NmU"/>
+<img class="aspect-square object-cover bg-surface-container-low opacity-60 hover:opacity-100 transition-opacity cursor-pointer" data-alt="A minimalist editorial photo showing a model from behind, wearing a loose-fitting linen shirt in a serene, neutral-toned gallery environment. The silhouette is architectural and relaxed. The lighting is high-key and soft, creating a calm and exclusive feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAYbxTGlGoH8QbQji34IHB7Pkfq9n7rmsHEe916MCOAS36byT-0kJd-DDqTBxB5i8r3twrkWOiXWs6HKWPBnAuz9cZO4u8BXdUSIdc1Ncwgts0ZrTPbapa0VFAs7QKQlNl3pAYvA-_N8pe4YaMYW6Sk3mmwY71MIM4onehKlXA_2pJgiR1no1Sc3ufAC1o5ao1hscTjlItFS7JHBfWRQYXJxg-ZDSkGftn1di8DGRvwSEPgTtTM8VJjPC9QkCNKWCEx7PcBxHU80A"/>
+<img class="aspect-square object-cover bg-surface-container-low opacity-60 hover:opacity-100 transition-opacity cursor-pointer" data-alt="An atmospheric shot of a linen shirt sleeve detail, showcasing the minimalist cuff design and the natural drape of the oatmeal fabric. Set against a beige plastered wall, the image uses gentle tonal layering to create depth and a sense of timeless elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABKulIw1yZXMc2Q9U8Tyivg6Y021bKBvXUqDucR4rQkE95wjcj5qRhRukroeGYxR1FL8kI5jZQDWnHzv0bekZQYWABdTapcFbxxcFqlx3wdgMvTbtuLyT0pGHfOnXPjekAx8uA9fBRmZST0wGJ4Zi2x0ejXZlVq0dtASoY-BJHo9uYxuAaFjRYDIHMoJ1sNxo8eSz4OvCD5OaMBQZ38n31-oDcVlECPOPR7pzDTluy51Pvyh_oA1JQjKL2PYGCASK5GRvAyIkBC0Y"/>
+<img class="aspect-square object-cover bg-surface-container-low opacity-60 hover:opacity-100 transition-opacity cursor-pointer" data-alt="A wide-angle editorial shot of a minimalist clothing display. The oatmeal linen shirt is featured prominently alongside other neutral garments. The space is a modern boutique with concrete floors and large windows, flooded with natural light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpldtQs1-iGc5TNE-DMblRLuCFzkXNtDHzLOS_D0UAxMk7CV-VGtLZttqyWwNfEbdH0g1WC4J_itB9NJGkGy60vGSFdhszaLZADQDAdu8U533PuATC-j0fY9zNqMXyDsHRq_VYvnM4lbtHZud2iY3U4iTGDMp2xcqJOzMLN0qnRvBJoQMW9V5Ia7E4UDw9Ji51MuNAop2ljKNWkkv0AsSSTkpPei4EfIItAOAZBhI5VZOslY3wUt6RO2rETXE4_wjsD0vttTY0UvI"/>
+</div>
+</div>
+<!-- Info Section: Spans 5 columns on desktop -->
+<div class="md:col-span-5 md:pl-8 flex flex-col pt-4">
+<div class="mb-2">
+<span class="text-label-caps font-label-caps text-on-surface-variant">SKU-LN-022</span>
+</div>
+<h1 class="text-headline-lg font-headline-lg mb-4">極簡亞麻寬鬆襯衫</h1>
+<p class="text-body-lg font-body-lg mb-10">NT$ 2,280</p>
+<!-- Options -->
+<div class="space-y-8 mb-12">
+<div>
+<p class="text-label-caps font-label-caps mb-3">顏色 / COLOR</p>
+<div class="flex gap-4">
+<button class="w-10 h-10 border border-primary flex items-center justify-center p-0.5" title="燕麥色">
+<div class="w-full h-full bg-[#E5E0D8]"></div>
+</button>
+<button class="w-10 h-10 border border-transparent hover:border-outline-variant flex items-center justify-center p-0.5" title="炭黑">
+<div class="w-full h-full bg-[#2D2D2D]"></div>
+</button>
+<button class="w-10 h-10 border border-transparent hover:border-outline-variant flex items-center justify-center p-0.5" title="珍珠白">
+<div class="w-full h-full bg-[#FFFFFF] border border-outline-variant/10"></div>
+</button>
+</div>
+</div>
+<div>
+<p class="text-label-caps font-label-caps mb-3">尺寸 / SIZE</p>
+<div class="flex flex-wrap gap-2">
+<button class="px-6 py-2 border border-primary text-primary font-label-caps hover:bg-primary hover:text-on-primary transition-colors">S</button>
+<button class="px-6 py-2 border border-outline-variant text-on-surface-variant font-label-caps hover:border-primary hover:text-primary transition-colors">M</button>
+<button class="px-6 py-2 border border-outline-variant text-on-surface-variant font-label-caps hover:border-primary hover:text-primary transition-colors">L</button>
+<button class="px-6 py-2 border border-outline-variant text-on-surface-variant font-label-caps hover:border-primary hover:text-primary transition-colors">XL</button>
+</div>
+</div>
+<div>
+<p class="text-label-caps font-label-caps mb-3">數量 / QUANTITY</p>
+<div class="flex items-center w-32 border border-outline-variant">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="remove">remove</span>
+</button>
+<span class="flex-1 text-center font-body-md">1</span>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-4 mb-16">
+<button class="w-full bg-primary text-on-primary py-5 font-label-caps hover:opacity-90 active:scale-[0.98] transition-all">加入購物車</button>
+<button class="w-full border border-primary text-primary py-5 font-label-caps hover:bg-primary hover:text-on-primary active:scale-[0.98] transition-all">立即購買</button>
+</div>
+<!-- Product Details Accordion-like Sections -->
+<div class="border-t border-outline-variant/30 space-y-0">
+<details class="group py-6 border-b border-outline-variant/30" open="">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-caps text-on-surface">
+                            材質說明
+                            <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-4 text-on-surface-variant text-body-md leading-relaxed">
+                            採用 100% 有機亞麻織就，保留天然纖維的獨特肌理與透氣性能。經環保酵素洗工藝處理，手感溫潤不刺癢，展現極致的自然垂墜感。
+                        </div>
+</details>
+<details class="group py-6 border-b border-outline-variant/30">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-caps text-on-surface">
+                            洗滌建議
+                            <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-4 text-on-surface-variant text-body-md">
+                            建議冷水手洗或乾洗。機器洗滌請選用柔洗模式並放入細網洗衣袋。不可漂白，低溫熨燙。
+                        </div>
+</details>
+<details class="group py-6 border-b border-outline-variant/30">
+<summary class="flex justify-between items-center cursor-pointer list-none font-label-caps text-on-surface">
+                            尺寸表
+                            <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-4">
+<table class="w-full text-left text-body-md text-on-surface-variant">
+<thead class="border-b border-outline-variant/20">
+<tr>
+<th class="py-2 font-label-caps">尺寸</th>
+<th class="py-2 font-label-caps">衣長</th>
+<th class="py-2 font-label-caps">胸寬</th>
+<th class="py-2 font-label-caps">肩寬</th>
+</tr>
+</thead>
+<tbody>
+<tr><td class="py-2">S</td><td class="py-2">72</td><td class="py-2">56</td><td class="py-2">48</td></tr>
+<tr><td class="py-2">M</td><td class="py-2">74</td><td class="py-2">58</td><td class="py-2">50</td></tr>
+<tr><td class="py-2">L</td><td class="py-2">76</td><td class="py-2">60</td><td class="py-2">52</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+</div>
+</div>
+</div>
+<!-- Recommendations Section -->
+<section class="mt-section-gap px-margin-mobile md:px-margin-desktop">
+<div class="mb-12 text-center">
+<h2 class="text-headline-md font-headline-md italic mb-2">您可能也會喜歡</h2>
+<div class="h-px w-20 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Recommended Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A minimalist fashion editorial photograph of wide-leg tailored trousers in a soft charcoal grey. The garment is shown in a high-contrast architectural setting with sharp shadows. The mood is sophisticated and avant-garde, emphasizing the sculptural quality of the fabric. Soft window light illuminates the fine details of the tailoring." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-WOLlSevur90GuHOQN7Qof0mYFlf9JQiiArrfW067GGi0WJRqU2hlXeQmW2fVrDGMYQzOfyWkJc4v_UF618Sx_b6hehY1AZ3zyOjDwZW48xY2_sDuTXMtKn5gXk8W3P_IKNDeDvNoWq73-gpp6o6Z8OtWJ937NbZl9o9VC7cbSD4cJJ_sTsUtT7OvYC1vDEVGIAKea0iHTzz7HHh5XzOOtiItge9FIJksZVCbZfMz_l9CrMHXbWnxTqsZTiWfrhzLapNsB2HvPh0"/>
+</div>
+<p class="text-headline-md font-headline-md text-sm mb-1">亞麻寬腿西裝褲</p>
+<p class="font-body-md text-on-surface-variant">NT$ 2,880</p>
+</div>
+<!-- Recommended Item 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low mb-4">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A high-end editorial shot of a minimalist long-line trench coat in a light sand color. The coat is displayed in a bright, white-walled gallery space with minimalist decor. The lighting is diffused and even, creating a clean, modern aesthetic. The focus is on the clean lines and high-quality construction of the outerwear piece." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf4l_D7S9iPGXS2zFfmek_KEu6nPkRKf8r_eB7rwxMsVgE2g9lY5n2lm5RysOiE8PvHXHslfTG10SSqdw6k_XNk7MEFSsrjhJpHZwnxkklA36_sYqm5f-4_HqljZ2bTBYrcnBJK_5_hm3H1NmH-WFsp4ckGs9Bt_9R-G-RAT1RMdGt9NuhyVglcgYoEzJHwhI2rwCETSjO7ml4HLQY1OpQpXSIy6CET923_UVTFE4GPs-hPNpY7_xHIFe1mHLgKQ95MFJ_D141ch8"/>
+</div>
+<p class="text-headline-md font-headline-md text-sm mb-1">極簡廓形長版大衣</p>
+<p class="font-body-md text-on-surface-variant">NT$ 4,580</p>
+</div>
+<!-- Decorative spacing for editorial feel -->
+<div class="hidden md:block col-span-2"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-margin-desktop flex flex-col items-center gap-8 bg-surface-container dark:bg-surface-container">
+<div class="text-headline-md font-headline-md text-primary dark:text-primary-fixed">極簡美學</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-16">
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">關於我們</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">配送政策</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">退換須知</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">聯絡我們</a>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant/60">
+            © 2024 極簡美學. All Rights Reserved.
+        </div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center py-4 px-margin-mobile bg-surface/90 backdrop-blur-md border-t border-outline-variant/10 md:hidden">
+<a href="list.html" class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-label-caps font-label-caps">探索</span>
+</a>
+<a href="list.html" class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="text-label-caps font-label-caps">分類</span>
+</a>
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="text-label-caps font-label-caps">購物袋</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant/60 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-label-caps font-label-caps">我的</span>
+</div>
+</nav>
+</body></html>
